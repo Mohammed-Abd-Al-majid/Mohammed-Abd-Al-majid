@@ -4,7 +4,7 @@
 
 ### Software Engineer · Backend Engineering · C# / .NET
 
-<p>   <a href="https://github.com/Mohammed-Abd-Al-majid">     <img src="https://img.shields.io/badge/GitHub-Mohammed--Abd--Al--majid-181717?style=for-the-badge&logo=github" alt="GitHub">   </a>   <a href="https://linkedin.com/in/mohammed-babiker-96b688433">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:[mohammed.abd.al.majid10@gmail.com](mailto:mohammed.abd.al.majid10@gmail.com)">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">   </a> </p>
+<p>   <a href="https://github.com/Mohammed-Abd-Al-majid">     <img src="https://img.shields.io/badge/GitHub-Mohammed--Abd--Al--majid-181717?style=for-the-badge&logo=github" alt="GitHub">   </a>   <a href="https://linkedin.com/in/abdulmajid100/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:[mohammed.abd.al.majid10@gmail.com](mailto:mohammed.abd.al.majid10@gmail.com)">     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">   </a> </p>
 
 <p>   <img src="https://komarev.com/ghpvc/?username=Mohammed-Abd-Al-majid&style=flat-square&color=blue" alt="Profile views"> </p>
 
